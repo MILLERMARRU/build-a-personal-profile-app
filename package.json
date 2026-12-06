@@ -1,0 +1,26 @@
+{
+  "name": "personal-profile-app",
+  "version": "1.0.0",
+  "description": "Servidor Express con las páginas y la API JSON del perfil de Camper Bot",
+  "main": "index.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "express",
+    "api",
+    "json",
+    "profile",
+    "freecodecamp"
+  ],
+  "author": "MILLERMARRU",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
